@@ -8,6 +8,114 @@ export default {
           }
         });
       }
+
+      if (url.pathname === '/v1/audio/transcriptions') {
+        if (request.method !== 'POST') {
+          return new Response('Only POST method is supported', { status: 405 });
+        }
+
+        // API Key 校验 (硬编码支持，可从环境变量读取，或者若未配置则默认使用 `sk-whisper-cloudflare-secret-key`)
+        const authHeader = request.headers.get('authorization') || '';
+        const token = authHeader.replace(/^bearer\s+/i, '');
+        const expectedKey = env.API_KEY || '12345678';
+        if (token !== expectedKey) {
+          return new Response(JSON.stringify({ error: { message: "Invalid API Key", type: "invalid_request_error", code: "invalid_api_key" } }), {
+            status: 401,
+            headers: { 'Content-Type': 'application/json' }
+          });
+        }
+
+        const contentType = request.headers.get('content-type') || '';
+        if (!contentType.includes('multipart/form-data')) {
+          return new Response('Invalid content type. Use multipart/form-data.', { status: 400 });
+        }
+
+        let formData;
+        try {
+          formData = await request.formData();
+        } catch (e) {
+          return new Response('Failed to parse form data: ' + e.message, { status: 400 });
+        }
+
+        const file = formData.get('file');
+        if (!file) {
+          return new Response('Missing file parameter', { status: 400 });
+        }
+
+        const response_format = formData.get('response_format') || 'json';
+        const language = formData.get('language') || null;
+        const prompt = formData.get('prompt') || null;
+
+        let arrayBuffer;
+        try {
+          arrayBuffer = await file.arrayBuffer();
+        } catch (e) {
+          return new Response('Failed to read file buffer: ' + e.message, { status: 400 });
+        }
+
+        const inputs = {
+          audio: arrayBufferToBase64(arrayBuffer),
+          task: 'transcribe',
+          vad_filter: true,
+        };
+
+        if (language) inputs.language = language;
+        if (prompt) inputs.initial_prompt = prompt;
+
+        let aiResponse;
+        try {
+          aiResponse = await env.AI.run("@cf/openai/whisper-large-v3-turbo", inputs);
+        } catch (e) {
+          console.error(e);
+          return Response.json({ error: "An unexpected error occurred: " + e.message }, { status: 500 });
+        }
+
+        const text = aiResponse.text || '';
+
+        if (response_format === 'json') {
+          return Response.json({ text });
+        }
+
+        if (response_format === 'verbose_json') {
+          return Response.json({
+            task: 'transcribe',
+            language: language || 'english',
+            duration: 0,
+            text: text,
+            segments: aiResponse.segments || []
+          });
+        }
+
+        if (response_format === 'text') {
+          return new Response(text, {
+            headers: {
+              'Content-Type': 'text/plain; charset=utf-8',
+            }
+          });
+        }
+
+        if (response_format === 'srt') {
+          const srt = convertWordsToSRT(aiResponse.segments || []);
+          return new Response(srt, {
+            headers: {
+              'Content-Type': 'text/plain; charset=utf-8',
+              'Content-Disposition': 'inline; filename="transcription.srt"'
+            }
+          });
+        }
+
+        if (response_format === 'vtt') {
+          const vtt = convertWordsToVTT(aiResponse.segments || []);
+          return new Response(vtt, {
+            headers: {
+              'Content-Type': 'text/vtt; charset=utf-8',
+              'Content-Disposition': 'inline; filename="transcription.vtt"'
+            }
+          });
+        }
+
+        return new Response(`Unsupported response format: ${response_format}`, { status: 400 });
+      }
   
       if (request.method !== 'POST') {
         return new Response('Only POST method is supported', { status: 405 });
@@ -92,6 +200,33 @@ export default {
     }
   
     return srt;
+  }
+
+  function convertWordsToVTT(segments) {
+    if (!Array.isArray(segments) || segments.length === 0) {
+      return 'WEBVTT\n\nNo transcription data.';
+    }
+
+    let vtt = 'WEBVTT\n\n';
+    const LF = String.fromCharCode(10);
+
+    for (let i = 0; i < segments.length; i++) {
+      const segment = segments[i];
+      const start = formatVTTTime(segment.start);
+      const end = formatVTTTime(segment.end);
+      vtt += start + ' --> ' + end + LF + segment.text + LF + LF;
+    }
+
+    return vtt;
+  }
+
+  function formatVTTTime(seconds) {
+    const ms = Math.floor((seconds % 1) * 1000);
+    const s = Math.floor(seconds) % 60;
+    const m = Math.floor(seconds / 60) % 60;
+    const h = Math.floor(seconds / 3600);
+  
+    return `${pad(h)}:${pad(m)}:${pad(s)}.${pad(ms, 3)}`;
   }
   
   function formatSRTTime(seconds) {
