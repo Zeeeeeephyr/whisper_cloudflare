@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "doubao-lite-32k-240428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122716163b2c90331db17702ff1ef9ef62383e60706980\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-32k",
+    "version": "240428",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-embedding-text-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122716185182d53b333e44850c2eef5c21d4cb70ea6e4a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-embedding",
+    "version": "text-240515",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-lite-4k-240328",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271622beda032d6cecb5226208c9b0c90a95c96a8dc9\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-4k",
+    "version": "240328",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-4k-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271628265e3fca906a74bb785f92423cc92b37bf3b88\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-128k-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122716239f5b39bc7c9b73397fde4239cc8a84b48723ff\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-128k",
+    "version": "240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-lite-4k-character-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271628d0805b45e3cce6a52cbcb9647569ef0c969e50\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-4k",
+    "version": "character-240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-4k-character-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271627aa5397b165da2577de074a3e1d2c0841c8f835\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "character-240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-4k-functioncall-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271625bdf0d8876ec55e469c432250c926544c2ed27d\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "functioncall-240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-lite-128k-240428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271623ea4a69cd411baf032d46b5f346221adc3f357b\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-128k",
+    "version": "240428",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "mistral-7b-instruct-v0.2",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271630d2e580f6bb6385a445f3c475c512e9ae436598\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "mistral-7b",
+    "version": "instruct-v0.2",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-32k-240615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271797a78e4bf9e905a6c19d35dac8ed03e6be200d21\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "240615",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-32k-character-240528",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271798831aa2c3f6dc2e82214a35999678cd033662d3\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "character-240528",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-32k-browsing-240615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271803bdf0d8876ec55e469c432250c926544c665cf7\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "browsing-240615",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-128k-240628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122718028de59cc126156ef9419088f6fa2f8da9118593\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-128k",
+    "version": "240628",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-4k-browsing-240524",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271805a2bd608b559c0fd451a75ea1fb6c13f9927f1f\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "browsing-240524",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-lite-32k-240628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122718056096258fd30acc9f16bb726aaebf34a751eda9\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-32k",
+    "version": "240628",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-4k-functioncall-240615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122718082fce94c16ddfe4e676dd71d9f8e09611f3d952\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "functioncall-240615",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-lite-4k-pretrain-character-240516",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271808a78e4bf9e905a6c19d35dac8ed03e6be2c5ec0\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-4k",
+    "version": "pretrain-character-240516",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-embedding-text-240715",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271806d7de4542f2cb4665397a3eedddf0de6183ac99\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-embedding",
+    "version": "text-240715",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-functioncall-240515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122718061773480a8a8832a2fb78799cf0b42733c08dad\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "functioncall-240515",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-32k-functioncall-preview",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122719801c0c6753674be13a7429d2b96e0ce0277d3235\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "functioncall-preview",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-browsing-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271981572fdc12977fa128088f145c73a50ff1c2f39b\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "browsing-240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-embedding-large-text-240915",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271986dd4f59ce804f9f0c9fccaca7075894943ce0c8\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-embedding-large",
+    "version": "text-240915",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-lite-128k-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271991d76bde1cbc64d4e78ca2611886b2c6a75f5aa4\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-128k",
+    "version": "240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-lite-32k-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271990d7de4542f2cb4665397a3eedddf0de611dd62d\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-32k",
+    "version": "240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227199477f9606cef83fa80b3d313b2e208ca1cef59d2\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-character-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271993aa5397b165da2577de074a3e1d2c0841df4e3a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "character-240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-4k-character-240728",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122719935858a2a297c7b8bf768c59a7f32fbdfeed7284\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-4k",
+    "version": "character-240728",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-pro-32k-functioncall-240815",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271990fc7bcbb7d43fe183dbed5bfff3b26ba220a97b\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "functioncall-240815",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-lite-4k-character-240828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512271995a6e6152fe8f1450b334d0370976336036311c6\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-4k",
+    "version": "character-240828",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-vision-lite-32k-241015",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272177d76bde1cbc64d4e78ca2611886b2c6a7b3d84b\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-vision-lite-32k",
+    "version": "241015",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-functioncall-241028",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272180d76bde1cbc64d4e78ca2611886b2c6a7149a94\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "functioncall-241028",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seaweed-241128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227218183b8bf492ee477f1caf0673edb7dbd43876ac0\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seaweed",
+    "version": "241128",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-browsing-241115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272193c5b3f9d60cef2f4f5261bc47633cdc2218439c\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "browsing-241115",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-lite-32k-character-241015",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272189914fae59327b82f715ebc473b811d700f459ee\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-32k",
+    "version": "character-241015",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-character-241215",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122721876bc07008344feaee43478f55fd03b6b4173227\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "character-241215",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-pro-256k-241115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122722013fe2781d3cc34bfe6085d0dc2c3e36f52ed507\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-256k",
+    "version": "241115",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-1-5-lite-32k-250115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227219463833ef1b46575706fd366729440fd358d094d\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-lite-32k",
+    "version": "250115",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-vision-pro-32k-241028",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272199e4fd4c285bd49f804239cddc30345c48982144\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-vision-pro-32k",
+    "version": "241028",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-pro-32k-241215",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272188275a44fd862e8b57dcd33414ced19696dcb2c5\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-pro-32k",
+    "version": "241215",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-pro-32k-250115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122723631ff0a97b687c5fa8cd89ea5bb2fbb8cbd13e40\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-pro-32k",
+    "version": "250115",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-vision-pro-32k-250115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272368572fdc12977fa128088f145c73a50ff1fe50f7\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-vision-pro-32k",
+    "version": "250115",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-1-5-pro-256k-250115",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122723751773480a8a8832a2fb78799cf0b42733c4b6ee\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-pro-256k",
+    "version": "250115",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-v3-241226",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272366ebd7c24e3cae4a4b683f52566c3e30e27aa4e8\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-v3",
+    "version": "241226",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "deepseek-r1-distill-qwen-7b-250120",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122723853b2b0407ffd677ecb32e5e07988358b9560ccd\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-r1-distill-qwen-7b",
+    "version": "250120",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-r1-distill-qwen-32b-250120",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227238260fde4f85d3ced80a85c9996730272b2190bf1\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-r1-distill-qwen-32b",
+    "version": "250120",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-r1-250120",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122723871ff0a97b687c5fa8cd89ea5bb2fbb8cb68734c\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-r1",
+    "version": "250120",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-pro-32k-character-250228",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272418d76bde1cbc64d4e78ca2611886b2c6a7397b29\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-pro-32k",
+    "version": "character-250228",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1.5-vision-lite-250315",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227242326c44c94e78e1636b22d696d555dc11e52866e\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-vision-lite",
+    "version": "250315",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-embedding-vision-241215",
+    "status": "failed",
+    "code": 500,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"InternalServiceError\",\"message\":\"The service encountered an unexpected internal error. Request id: 0217855122723809f663fff68d336b1dca042ed755c42d232f846\",\"param\":\"\",\"type\":\"InternalServerError\"}}",
+    "name": "doubao-embedding-vision",
+    "version": "241215",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding",
+      "ImageEmbedding"
+    ]
+  },
+  {
+    "id": "deepseek-v3-250324",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272548d7de4542f2cb4665397a3eedddf0de619a8838\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-v3",
+    "version": "250324",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1.5-vision-pro-250328",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272550387079dd26c99e87d331bd24b7eb1a4ce8c7c1\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-vision-pro",
+    "version": "250328",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-1.5-ui-tars-250328",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272548840fd37cfe82fdd108ca4a9d2a652575ee348c\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-ui-tars",
+    "version": "250328",
+    "status_in_api": "Shutdown",
+    "task_type": null
+  },
+  {
+    "id": "doubao-1-5-thinking-pro-250415",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272557ebd7c24e3cae4a4b683f52566c3e30e227a2df\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-thinking-pro",
+    "version": "250415",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "wan2-1-14b-i2v-250225",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272558dd4f59ce804f9f0c9fccaca70758949458bb1b\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "wan2-1-14b",
+    "version": "i2v-250225",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-lite-32k-character-250228",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122725581773480a8a8832a2fb78799cf0b4273351ecce\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-lite-32k",
+    "version": "character-250228",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-thinking-pro-m-250415",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272616275a44fd862e8b57dcd33414ced19696af5b9f\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-thinking-pro",
+    "version": "m-250415",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "wan2-1-14b-t2v-250225",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272616e4fd4c285bd49f804239cddc30345c4865b84a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "wan2-1-14b",
+    "version": "t2v-250225",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-embedding-vision-250328",
+    "status": "failed",
+    "code": 500,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"InternalServiceError\",\"message\":\"The service encountered an unexpected internal error. Request id: 021785512272544beda032d6cecb5226208c9b0c90a95c98d731d\",\"param\":\"\",\"type\":\"InternalServerError\"}}",
+    "name": "doubao-embedding-vision",
+    "version": "250328",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding",
+      "ImageEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-seedance-1-0-lite-i2v-250428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272707cbbef0300aace80be9f76027bd9c819d369839\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-1-0-lite-i2v",
+    "version": "250428",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "ImageToVideo"
+    ]
+  },
+  {
+    "id": "doubao-seedance-1-0-lite-t2v-250428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122727125858a2a297c7b8bf768c59a7f32fbdfe3351b0\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-1-0-lite-t2v",
+    "version": "250428",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "wan2-1-14b-flf2v-250417",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272754aa7601d856acc5d07838549fc17d6351a3c756\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "wan2-1-14b",
+    "version": "flf2v-250417",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "ImageToVideo"
+    ]
+  },
+  {
+    "id": "doubao-1-5-thinking-vision-pro-250428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272761d229a9114d6aef8e6b28a3d3cb102a6b69c1e6\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-thinking-vision-pro",
+    "version": "250428",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-1-5-thinking-pro-m-250428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122727685132ef2fc362c0fde720570d7def1b4f6d75ff\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-thinking-pro",
+    "version": "m-250428",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-embedding-large-text-250515",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272771c3e452fc13d1575f4c4fc19c0a06ce18ee9dee\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-embedding-large",
+    "version": "text-250515",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-seedream-3-0-t2i-250415",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272760f1149078756151b3b9bef96b02590752723611\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedream-3-0-t2i",
+    "version": "250415",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextToImage"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-flash-250615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272789275a44fd862e8b57dcd33414ced196965c9581\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-flash",
+    "version": "250615",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-r1-250528",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122728066bc07008344feaee43478f55fd03b6b4ca5e90\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-r1",
+    "version": "250528",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-ui-tars-250428",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227280877f9606cef83fa80b3d313b2e208ca1c6073ae\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-ui-tars",
+    "version": "250428",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-thinking-250615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272901831aa2c3f6dc2e82214a35999678cd03348eb6\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-thinking",
+    "version": "250615",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-250615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272904a78e4bf9e905a6c19d35dac8ed03e6be7eb1c9\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6",
+    "version": "250615",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-thinking-250715",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122729502fce94c16ddfe4e676dd71d9f8e096116547b8\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-thinking",
+    "version": "250715",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seededit-3-0-i2i-250628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122729511773480a8a8832a2fb78799cf0b42733444e49\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seededit-3-0-i2i",
+    "version": "250628",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "ImageToImage"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-flash-250715",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122729568eef9b5d374f54f74065e769710e9db4cdb59a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-flash",
+    "version": "250715",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-1-5-pro-32k-character-250715",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272960914fae59327b82f715ebc473b811d700870d8a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-1-5-pro-32k",
+    "version": "character-250715",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seedance-1-0-pro-250528",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272958aeb0be8cb8117073a5744a243916f9561d0b86\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-1-0-pro",
+    "version": "250528",
+    "status_in_api": null,
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-vision-250815",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512272989ebd7c24e3cae4a4b683f52566c3e30e2f51491\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-vision",
+    "version": "250815",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-embedding-vision-250615",
+    "status": "failed",
+    "code": 500,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"InternalServiceError\",\"message\":\"The service encountered an unexpected internal error. Request id: 0217855122729522d60f863e4315e8806c7747df8d22708da30cf\",\"param\":\"\",\"type\":\"InternalServerError\"}}",
+    "name": "doubao-embedding-vision",
+    "version": "250615",
+    "status_in_api": null,
+    "task_type": [
+      "ImageEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-flash-250828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122730851c4c28e26c266d30c807e3f14d371f9596a1f8\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-flash",
+    "version": "250828",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-v3-1-250821",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122730872fce94c16ddfe4e676dd71d9f8e096112335f0\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-v3-1",
+    "version": "250821",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "qwen2-5-72b-20240919",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122731272fce94c16ddfe4e676dd71d9f8e09611922072\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "qwen2-5-72b",
+    "version": "20240919",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "glm-4-5-air-20250728",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273139bdf0d8876ec55e469c432250c926544c379a32\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "glm-4-5-air",
+    "version": "20250728",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "qwen3-32b-20250429",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273142c3e452fc13d1575f4c4fc19c0a06ce181dc9b1\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "qwen3-32b",
+    "version": "20250429",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "qwen3-8b-20250429",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122731441773480a8a8832a2fb78799cf0b42733e6aaba\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "qwen3-8b",
+    "version": "20250429",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "doubao-seedream-4-0-250828",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227313914c42a60562dfb6c540ee32d577db5466ebc4a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedream-4-0",
+    "version": "250828",
+    "status_in_api": null,
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ]
+  },
+  {
+    "id": "doubao-seed-translation-250915",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122732065ac4cf74da7c882946ee3ea75b03891c5fd38a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-translation",
+    "version": "250915",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-smart-router-250928",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122732675ac4cf74da7c882946ee3ea75b03891c997bbc\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-smart-router",
+    "version": "250928",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "deepseek-v3-1-terminus",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273269d76bde1cbc64d4e78ca2611886b2c6a7994c06\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-v3-1",
+    "version": "terminus",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-251015",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273329bdfa50a720874f4e32fe5f98738601187e8861\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6",
+    "version": "251015",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-6-lite-251015",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122733315182d53b333e44850c2eef5c21d4cb708e10f8\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-6-lite",
+    "version": "251015",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed3d-1-0-250928",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227333326c44c94e78e1636b22d696d555dc11e28e7c9\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed3d-1-0",
+    "version": "250928",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "ImageTo3D"
+    ]
+  },
+  {
+    "id": "doubao-seedance-1-0-pro-fast-251015",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122733332c0832a1486094b2097265cebfefa1c76d6c0a\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-1-0-pro-fast",
+    "version": "251015",
+    "status_in_api": null,
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-seed-code-preview-251028",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273399b63da7653fc4f8c7bdcf4dfd40872aa41ae1af\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-code",
+    "version": "preview-251028",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "qwen3-0-6b-20250429",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273451840fd37cfe82fdd108ca4a9d2a65257539b611\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "qwen3-0-6b",
+    "version": "20250429",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "qwen3-14b-20250429",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122734625858a2a297c7b8bf768c59a7f32fbdfe6b2ea7\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "qwen3-14b",
+    "version": "20250429",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "deepseek-v3-2-251201",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122735161a075693bd93985ba47542ecd43c1bf6d94468\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "deepseek-v3-2",
+    "version": "251201",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seedream-4-5-251128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122735190d3bea96652985f3709b7c7ee1b15ac4d47f03\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedream-4-5",
+    "version": "251128",
+    "status_in_api": null,
+    "task_type": [
+      "TextToImage",
+      "ImageToImage"
+    ]
+  },
+  {
+    "id": "doubao-seedance-1-5-pro-251215",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122735193b2c90331db17702ff1ef9ef62383e60a1b1ba\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-1-5-pro",
+    "version": "251215",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextToAudioVideo",
+      "ImageToAudioVideo",
+      "ImageToVideo",
+      "TextToVideo"
+    ]
+  },
+  {
+    "id": "doubao-embedding-vision-251215",
+    "status": "failed",
+    "code": 500,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"InternalServiceError\",\"message\":\"The service encountered an unexpected internal error. Request id: 021785512273516a6e6152fe8f1450b334d037097633603c87c18\",\"param\":\"\",\"type\":\"InternalServerError\"}}",
+    "name": "doubao-embedding-vision",
+    "version": "251215",
+    "status_in_api": null,
+    "task_type": [
+      "ImageEmbedding"
+    ]
+  },
+  {
+    "id": "doubao-seed-1-8-251228",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122736124611219e5b4de0538a5e909296540400142aef\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-1-8",
+    "version": "251228",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "glm-4-7-251222",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122736162d60f863e4315e8806c7747df8d22708686a06\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "glm-4-7",
+    "version": "251222",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-character-251128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122736732e0193884173b386524303886e78c3419eb72e\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-character",
+    "version": "251128",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seedance-2-0-260128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273715985fcb318f063148379b998f96dcc94ee13d6f\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-2-0",
+    "version": "260128",
+    "status_in_api": null,
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoExtension",
+      "VideoEditing"
+    ]
+  },
+  {
+    "id": "doubao-seedream-5-0-260128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122737193b2b0407ffd677ecb32e5e07988358b98e038c\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedream-5-0",
+    "version": "260128",
+    "status_in_api": null,
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ]
+  },
+  {
+    "id": "doubao-seedance-2-0-fast-260128",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227376865a9bdff76a2fbd6d7791d2335c6a998d2448e\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-2-0-fast",
+    "version": "260128",
+    "status_in_api": null,
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoExtension",
+      "VideoEditing"
+    ]
+  },
+  {
+    "id": "hyper3d-gen2-260112",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273858aeb0be8cb8117073a5744a243916f956f9a13d\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "hyper3d-gen2",
+    "version": "260112",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "hitem3d-2-0-251223",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512273867556a0b139fa45462562de62a2b19e081611834\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "hitem3d-2-0",
+    "version": "251223",
+    "status_in_api": null,
+    "task_type": null
+  },
+  {
+    "id": "doubao-seed3d-2-0-260328",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122739577904abb9448890f9b94c80482cf61b293964c1\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed3d-2-0",
+    "version": "260328",
+    "status_in_api": null,
+    "task_type": [
+      "ImageTo3D"
+    ]
+  },
+  {
+    "id": "kimi-k2-250905",
+    "status": "success",
+    "code": 200,
+    "reply": "",
+    "error": null,
+    "name": "kimi-k2",
+    "version": "250905",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-lite-260215",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there! How",
+    "error": null,
+    "name": "doubao-seed-2-0-lite",
+    "version": "260215",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seedance-2-0-mini-260615",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122748940515b961aa2f7bb566212378fedc8c26492954\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-2-0-mini",
+    "version": "260615",
+    "status_in_api": null,
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoEditing",
+      "VideoExtension"
+    ]
+  },
+  {
+    "id": "deepseek-v4-pro-260425",
+    "status": "success",
+    "code": 200,
+    "reply": "",
+    "error": null,
+    "name": "deepseek-v4-pro",
+    "version": "260425",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-1-pro-260628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 02178551227508383b8bf492ee477f1caf0673edb7dbd4316d023\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-2-1-pro",
+    "version": "260628",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "deepseek-v4-flash-260425",
+    "status": "success",
+    "code": 200,
+    "reply": "",
+    "error": null,
+    "name": "deepseek-v4-flash",
+    "version": "260425",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-character-260628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512275273275a44fd862e8b57dcd33414ced1969613c72f\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-character",
+    "version": "260628",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-evolving",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512275340c5b3f9d60cef2f4f5261bc47633cdc225f5bc3\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seed-evolving",
+    "version": "latest-version",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-code-preview-260215",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there! How",
+    "error": null,
+    "name": "doubao-seed-2-0-code",
+    "version": "preview-260215",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-lite-260428",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there! How",
+    "error": null,
+    "name": "doubao-seed-2-0-lite",
+    "version": "260428",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration",
+      "SpeechToText"
+    ]
+  },
+  {
+    "id": "doubao-seedance-2-5-260628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 0217855122755161b8c9f69a83502ac57f9e97e4a3cfb74b9c905\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedance-2-5",
+    "version": "260628",
+    "status_in_api": null,
+    "task_type": [
+      "VideoEditing",
+      "VideoExtension",
+      "MultimodalToVideo"
+    ]
+  },
+  {
+    "id": "doubao-seedream-5-0-pro-260628",
+    "status": "failed",
+    "code": 404,
+    "reply": null,
+    "error": "{\"error\":{\"code\":\"UnsupportedModel\",\"message\":\"The requested model does not support the coding plan feature. Please refer to the documentation at https://www.volcengine.com/docs/82379/1925114 to select a compatible model. Request id: 021785512275515cf5934f7e968e1f921d50c602083c1b37de8bd\",\"param\":\"\",\"type\":\"\"}}",
+    "name": "doubao-seedream-5-0-pro",
+    "version": "260628",
+    "status_in_api": null,
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-mini-260428",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there!",
+    "error": null,
+    "name": "doubao-seed-2-0-mini",
+    "version": "260428",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration",
+      "SpeechToText"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-pro-260215",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there!",
+    "error": null,
+    "name": "doubao-seed-2-0-pro",
+    "version": "260215",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "glm-5-2-260617",
+    "status": "success",
+    "code": 200,
+    "reply": "",
+    "error": null,
+    "name": "glm-5-2",
+    "version": "260617",
+    "status_in_api": null,
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-0-mini-260215",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there!",
+    "error": null,
+    "name": "doubao-seed-2-0-mini",
+    "version": "260215",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "doubao-seed-2-1-turbo-260628",
+    "status": "success",
+    "code": 200,
+    "reply": "Hi there👋",
+    "error": null,
+    "name": "doubao-seed-2-1-turbo",
+    "version": "260628",
+    "status_in_api": null,
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "kimi-k2-250711",
+    "status": "error",
+    "code": null,
+    "reply": null,
+    "error": "HTTPSConnectionPool(host='ark.cn-beijing.volces.com', port=443): Read timed out. (read timeout=15)",
+    "name": "kimi-k2",
+    "version": "250711",
+    "status_in_api": "Shutdown",
+    "task_type": [
+      "TextGeneration"
+    ]
+  },
+  {
+    "id": "kimi-k2-thinking-251104",
+    "status": "error",
+    "code": null,
+    "reply": null,
+    "error": "HTTPSConnectionPool(host='ark.cn-beijing.volces.com', port=443): Read timed out. (read timeout=15)",
+    "name": "kimi-k2",
+    "version": "thinking-251104",
+    "status_in_api": "Retiring",
+    "task_type": [
+      "TextGeneration"
+    ]
+  }
+]

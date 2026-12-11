@@ -1,0 +1,1193 @@
+[
+  {
+    "created": 1749465881,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-1-0-pro-250528",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "first_frame",
+        "first_last_frame"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-1-0-pro",
+    "object": "model",
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ],
+    "token_limits": {},
+    "version": "250528"
+  },
+  {
+    "created": 1750314847,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-embedding-vision-250615",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    "name": "doubao-embedding-vision",
+    "object": "model",
+    "task_type": [
+      "ImageEmbedding"
+    ],
+    "token_limits": {
+      "context_window": 131072,
+      "max_input_token_length": 131072
+    },
+    "version": "250615"
+  },
+  {
+    "created": 1756904544,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "glm-4-5-air-20250728",
+    "modalities": {},
+    "name": "glm-4-5-air",
+    "object": "model",
+    "token_limits": {},
+    "version": "20250728"
+  },
+  {
+    "created": 1756904653,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "qwen3-8b-20250429",
+    "modalities": {},
+    "name": "qwen3-8b",
+    "object": "model",
+    "token_limits": {},
+    "version": "20250429"
+  },
+  {
+    "created": 1756905470,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "qwen3-32b-20250429",
+    "modalities": {},
+    "name": "qwen3-32b",
+    "object": "model",
+    "token_limits": {},
+    "version": "20250429"
+  },
+  {
+    "created": 1756905592,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "qwen2-5-72b-20240919",
+    "modalities": {},
+    "name": "qwen2-5-72b",
+    "object": "model",
+    "token_limits": {},
+    "version": "20240919"
+  },
+  {
+    "created": 1757244120,
+    "domain": "ImageGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedream-4-0-250828",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ]
+    },
+    "name": "doubao-seedream-4-0",
+    "object": "model",
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ],
+    "token_limits": {},
+    "version": "250828"
+  },
+  {
+    "created": 1758007209,
+    "domain": "LLM",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seed-translation-250915",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-translation",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 4096,
+      "max_input_token_length": 1024,
+      "max_output_token_length": 3072
+    },
+    "version": "250915"
+  },
+  {
+    "created": 1758877484,
+    "domain": "Router",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-smart-router-250928",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-smart-router",
+    "object": "model",
+    "token_limits": {},
+    "version": "250928"
+  },
+  {
+    "created": 1760414492,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-1-0-pro-fast-251015",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-1-0-pro-fast",
+    "object": "model",
+    "task_type": [
+      "ImageToVideo",
+      "TextToVideo"
+    ],
+    "token_limits": {},
+    "version": "251015"
+  },
+  {
+    "created": 1762786120,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "qwen3-0-6b-20250429",
+    "modalities": {},
+    "name": "qwen3-0-6b",
+    "object": "model",
+    "token_limits": {},
+    "version": "20250429"
+  },
+  {
+    "created": 1762786375,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "qwen3-14b-20250429",
+    "modalities": {},
+    "name": "qwen3-14b",
+    "object": "model",
+    "token_limits": {},
+    "version": "20250429"
+  },
+  {
+    "created": 1764294940,
+    "domain": "ImageGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedream-4-5-251128",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ]
+    },
+    "name": "doubao-seedream-4-5",
+    "object": "model",
+    "task_type": [
+      "TextToImage",
+      "ImageToImage"
+    ],
+    "token_limits": {},
+    "version": "251128"
+  },
+  {
+    "created": 1764645281,
+    "domain": "",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-embedding-vision-251215",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    "name": "doubao-embedding-vision",
+    "object": "model",
+    "task_type": [
+      "ImageEmbedding"
+    ],
+    "token_limits": {
+      "context_window": 131072,
+      "max_input_token_length": 131072
+    },
+    "version": "251215"
+  },
+  {
+    "created": 1767958115,
+    "domain": "LLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-character-251128",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-character",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 131072,
+      "max_input_token_length": 98304,
+      "max_output_token_length": 32768
+    },
+    "version": "251128"
+  },
+  {
+    "created": 1770131613,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": true,
+        "batch_job": true
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-lite-260215",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-lite",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260215"
+  },
+  {
+    "created": 1770189126,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-2-0-260128",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-2-0",
+    "object": "model",
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoExtension",
+      "VideoEditing"
+    ],
+    "token_limits": {},
+    "version": "260128"
+  },
+  {
+    "created": 1770190658,
+    "domain": "ImageGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedream-5-0-260128",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ]
+    },
+    "name": "doubao-seedream-5-0",
+    "object": "model",
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ],
+    "token_limits": {},
+    "version": "260128"
+  },
+  {
+    "created": 1770361611,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": true,
+        "batch_job": true
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-mini-260215",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-mini",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260215"
+  },
+  {
+    "created": 1770361777,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-pro-260215",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-pro",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260215"
+  },
+  {
+    "created": 1770734929,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-2-0-fast-260128",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-2-0-fast",
+    "object": "model",
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoExtension",
+      "VideoEditing"
+    ],
+    "token_limits": {},
+    "version": "260128"
+  },
+  {
+    "created": 1770998079,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-code-preview-260215",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-code",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "preview-260215"
+  },
+  {
+    "created": 1774428230,
+    "domain": "3DGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "hyper3d-gen2-260112",
+    "modalities": {
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "three_d"
+      ]
+    },
+    "name": "hyper3d-gen2",
+    "object": "model",
+    "token_limits": {},
+    "version": "260112"
+  },
+  {
+    "created": 1774431204,
+    "domain": "3DGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "hitem3d-2-0-251223",
+    "modalities": {
+      "input_modalities": [
+        "image"
+      ],
+      "output_modalities": [
+        "three_d"
+      ]
+    },
+    "name": "hitem3d-2-0",
+    "object": "model",
+    "token_limits": {},
+    "version": "251223"
+  },
+  {
+    "created": 1775281921,
+    "domain": "3DGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seed3d-2-0-260328",
+    "modalities": {
+      "input_modalities": [
+        "image"
+      ],
+      "output_modalities": [
+        "three_d"
+      ]
+    },
+    "name": "doubao-seed3d-2-0",
+    "object": "model",
+    "task_type": [
+      "ImageTo3D"
+    ],
+    "token_limits": {},
+    "version": "260328"
+  },
+  {
+    "created": 1778037357,
+    "domain": "VLM",
+    "features": {
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-mini-260428",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-mini",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration",
+      "SpeechToText"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 229376,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260428"
+  },
+  {
+    "created": 1778037480,
+    "domain": "VLM",
+    "features": {
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-0-lite-260428",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-0-lite",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration",
+      "SpeechToText"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 229376,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260428"
+  },
+  {
+    "created": 1778837387,
+    "domain": "LLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "deepseek-v4-pro-260425",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "deepseek-v4-pro",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 1048576,
+      "max_input_token_length": 1048576,
+      "max_output_token_length": 393216,
+      "max_reasoning_token_length": 393216
+    },
+    "version": "260425"
+  },
+  {
+    "created": 1778916543,
+    "domain": "LLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "deepseek-v4-flash-260425",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "deepseek-v4-flash",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 1048576,
+      "max_input_token_length": 1048576,
+      "max_output_token_length": 393216,
+      "max_reasoning_token_length": 393216
+    },
+    "version": "260425"
+  },
+  {
+    "created": 1781024994,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-2-0-mini-260615",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-2-0-mini",
+    "object": "model",
+    "task_type": [
+      "MultimodalToVideo",
+      "VideoEditing",
+      "VideoExtension"
+    ],
+    "token_limits": {},
+    "version": "260615"
+  },
+  {
+    "created": 1781612200,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": true,
+        "batch_job": true
+      },
+      "cache": {
+        "prefix_cache": true,
+        "session_cache": true
+      },
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-1-pro-260628",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-1-pro",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 262144,
+      "max_reasoning_token_length": 262144
+    },
+    "version": "260628"
+  },
+  {
+    "created": 1781612321,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-2-1-turbo-260628",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-2-1-turbo",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 262144,
+      "max_input_token_length": 262144,
+      "max_output_token_length": 262144,
+      "max_reasoning_token_length": 262144
+    },
+    "version": "260628"
+  },
+  {
+    "created": 1781612406,
+    "domain": "LLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-character-260628",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-character",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 131072,
+      "max_input_token_length": 98304,
+      "max_output_token_length": 32768
+    },
+    "version": "260628"
+  },
+  {
+    "created": 1782135661,
+    "domain": "VLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": false,
+        "session_cache": false
+      },
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": true
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "doubao-seed-evolving",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "doubao-seed-evolving",
+    "object": "model",
+    "task_type": [
+      "VisualQuestionAnswering",
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 1048576,
+      "max_input_token_length": 1048576,
+      "max_output_token_length": 262144,
+      "max_reasoning_token_length": 262144
+    },
+    "version": "latest-version"
+  },
+  {
+    "created": 1782373705,
+    "domain": "LLM",
+    "features": {
+      "batch": {
+        "batch_chat": false,
+        "batch_job": false
+      },
+      "cache": {
+        "prefix_cache": true,
+        "session_cache": true
+      },
+      "structured_outputs": {
+        "json_object": true,
+        "json_schema": false
+      },
+      "tools": {
+        "function_calling": true
+      }
+    },
+    "id": "glm-5-2-260617",
+    "modalities": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "name": "glm-5-2",
+    "object": "model",
+    "task_type": [
+      "TextGeneration"
+    ],
+    "token_limits": {
+      "context_window": 1048576,
+      "max_input_token_length": 1048576,
+      "max_output_token_length": 131072,
+      "max_reasoning_token_length": 131072
+    },
+    "version": "260617"
+  },
+  {
+    "created": 1782821774,
+    "domain": "ImageGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedream-5-0-pro-260628",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "image"
+      ]
+    },
+    "name": "doubao-seedream-5-0-pro",
+    "object": "model",
+    "task_type": [
+      "ImageToImage",
+      "TextToImage"
+    ],
+    "token_limits": {},
+    "version": "260628"
+  },
+  {
+    "created": 1782822149,
+    "domain": "VideoGeneration",
+    "features": {
+      "structured_outputs": {
+        "json_object": false,
+        "json_schema": false
+      }
+    },
+    "id": "doubao-seedance-2-5-260628",
+    "modalities": {
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "output_modalities": [
+        "video"
+      ]
+    },
+    "name": "doubao-seedance-2-5",
+    "object": "model",
+    "task_type": [
+      "VideoEditing",
+      "VideoExtension",
+      "MultimodalToVideo"
+    ],
+    "token_limits": {},
+    "version": "260628"
+  }
+]
